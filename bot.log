@@ -1,0 +1,101 @@
+2026-03-24 16:13:06 | INFO     | data_fetcher | Exchange configured in PRODUCTION mode.
+2026-03-24 16:13:06 | INFO     | bot.main | Bot started. Mode=DRY-RUN | Symbol=BTC/USDT | TF=1h
+2026-03-24 16:13:06 | INFO     | bot.main | Starting trading loop | symbol=BTC/USDT | tf=1h | interval=60s
+2026-03-24 16:13:06 | WARNING  | data_fetcher | Network error on attempt 1: binance {"code":-1021,"msg":"Timestamp for this request was 1000ms ahead of the server's time."}
+2026-03-24 16:13:12 | WARNING  | data_fetcher | Network error on attempt 2: binance {"code":-1021,"msg":"Timestamp for this request was 1000ms ahead of the server's time."}
+2026-03-24 16:13:17 | WARNING  | data_fetcher | Network error on attempt 3: binance {"code":-1021,"msg":"Timestamp for this request was 1000ms ahead of the server's time."}
+2026-03-24 16:13:17 | ERROR    | data_fetcher | All 3 attempts to fetch OHLCV failed.
+2026-03-24 16:13:17 | WARNING  | bot.main | No data received. Skipping cycle.
+2026-03-24 16:14:07 | INFO     | data_fetcher | Exchange configured in PRODUCTION mode.
+2026-03-24 16:14:07 | INFO     | bot.main | Bot started. Mode=DRY-RUN | Symbol=BTC/USDT | TF=1h
+2026-03-24 16:14:07 | INFO     | bot.main | Starting trading loop | symbol=BTC/USDT | tf=1h | interval=60s
+2026-03-24 16:14:07 | WARNING  | data_fetcher | Network error on attempt 1: binance {"code":-1021,"msg":"Timestamp for this request was 1000ms ahead of the server's time."}
+2026-03-24 16:14:13 | WARNING  | data_fetcher | Network error on attempt 2: binance {"code":-1021,"msg":"Timestamp for this request was 1000ms ahead of the server's time."}
+2026-03-24 16:14:17 | WARNING  | data_fetcher | Network error on attempt 1: binance {"code":-1021,"msg":"Timestamp for this request was 1000ms ahead of the server's time."}
+2026-03-24 16:14:18 | WARNING  | data_fetcher | Network error on attempt 3: binance {"code":-1021,"msg":"Timestamp for this request was 1000ms ahead of the server's time."}
+2026-03-24 16:14:18 | ERROR    | data_fetcher | All 3 attempts to fetch OHLCV failed.
+2026-03-24 16:14:18 | WARNING  | bot.main | No data received. Skipping cycle.
+2026-03-24 16:14:23 | WARNING  | data_fetcher | Network error on attempt 2: binance {"code":-1021,"msg":"Timestamp for this request was 1000ms ahead of the server's time."}
+2026-03-24 16:14:28 | WARNING  | data_fetcher | Network error on attempt 3: binance {"code":-1021,"msg":"Timestamp for this request was 1000ms ahead of the server's time."}
+2026-03-24 16:14:28 | ERROR    | data_fetcher | All 3 attempts to fetch OHLCV failed.
+2026-03-24 16:14:28 | WARNING  | bot.main | No data received. Skipping cycle.
+2026-03-24 16:14:55 | INFO     | bot.main | Shutdown signal received (2). Stopping after current cycle...
+2026-03-24 16:14:58 | INFO     | bot.main | Trading loop stopped.
+2026-03-24 16:15:18 | WARNING  | data_fetcher | Network error on attempt 1: binance {"code":-1021,"msg":"Timestamp for this request was 1000ms ahead of the server's time."}
+2026-03-24 16:15:23 | WARNING  | data_fetcher | Network error on attempt 2: binance {"code":-1021,"msg":"Timestamp for this request was 1000ms ahead of the server's time."}
+2026-03-24 16:15:29 | WARNING  | data_fetcher | Network error on attempt 3: binance {"code":-1021,"msg":"Timestamp for this request was 1000ms ahead of the server's time."}
+2026-03-24 16:15:29 | ERROR    | data_fetcher | All 3 attempts to fetch OHLCV failed.
+2026-03-24 16:15:29 | WARNING  | bot.main | No data received. Skipping cycle.
+2026-03-24 16:16:20 | INFO     | bot.main | Shutdown signal received (2). Stopping after current cycle...
+2026-03-24 16:16:24 | INFO     | bot.main | Trading loop stopped.
+2026-03-24 16:18:20 | INFO     | data_fetcher | Exchange configured in PRODUCTION mode.
+2026-03-24 16:18:21 | INFO     | data_fetcher | Clock synced with Binance server. Offset: 1741ms
+2026-03-24 16:18:21 | INFO     | bot.main | Bot started. Mode=DRY-RUN | Symbol=BTC/USDT | TF=1h
+2026-03-24 16:18:21 | INFO     | bot.main | Starting trading loop | symbol=BTC/USDT | tf=1h | interval=60s
+2026-03-24 16:18:26 | INFO     | data_fetcher | OHLCV fetched successfully: 300 candles | latest close=69977.2900
+2026-03-24 16:18:26 | INFO     | strategy | Indicators | close=69977.2900 | EMA50=70036.2178 | EMA200=70473.3203 | RSI=47.96
+2026-03-24 16:18:26 | INFO     | strategy | Strategy signal: HOLD → ⏸️  HOLD: Trend=bearish | RSI=48.0 not in buy/sell zone | EMA50=70036.22 | EMA200=70473.32
+2026-03-24 16:19:26 | INFO     | data_fetcher | OHLCV fetched successfully: 300 candles | latest close=69955.5100
+2026-03-24 16:19:26 | INFO     | strategy | Indicators | close=69955.5100 | EMA50=70035.3637 | EMA200=70473.1036 | RSI=47.70
+2026-03-24 16:19:26 | INFO     | strategy | Strategy signal: HOLD → ⏸️  HOLD: Trend=bearish | RSI=47.7 not in buy/sell zone | EMA50=70035.36 | EMA200=70473.10
+2026-03-24 16:20:26 | INFO     | data_fetcher | OHLCV fetched successfully: 300 candles | latest close=69975.4400
+2026-03-24 16:20:26 | INFO     | strategy | Indicators | close=69975.4400 | EMA50=70036.1453 | EMA200=70473.3019 | RSI=47.93
+2026-03-24 16:20:26 | INFO     | strategy | Strategy signal: HOLD → ⏸️  HOLD: Trend=bearish | RSI=47.9 not in buy/sell zone | EMA50=70036.15 | EMA200=70473.30
+2026-03-24 16:21:26 | INFO     | data_fetcher | OHLCV fetched successfully: 300 candles | latest close=69971.5600
+2026-03-24 16:21:26 | INFO     | strategy | Indicators | close=69971.5600 | EMA50=70035.9931 | EMA200=70473.2633 | RSI=47.89
+2026-03-24 16:21:26 | INFO     | strategy | Strategy signal: HOLD → ⏸️  HOLD: Trend=bearish | RSI=47.9 not in buy/sell zone | EMA50=70035.99 | EMA200=70473.26
+2026-03-24 16:22:27 | INFO     | data_fetcher | OHLCV fetched successfully: 300 candles | latest close=69973.7300
+2026-03-24 16:22:27 | INFO     | strategy | Indicators | close=69973.7300 | EMA50=70036.0782 | EMA200=70473.2849 | RSI=47.91
+2026-03-24 16:22:27 | INFO     | strategy | Strategy signal: HOLD → ⏸️  HOLD: Trend=bearish | RSI=47.9 not in buy/sell zone | EMA50=70036.08 | EMA200=70473.28
+2026-03-24 16:23:27 | INFO     | data_fetcher | OHLCV fetched successfully: 300 candles | latest close=69991.0400
+2026-03-24 16:23:27 | INFO     | strategy | Indicators | close=69991.0400 | EMA50=70036.7570 | EMA200=70473.4571 | RSI=48.12
+2026-03-24 16:23:27 | INFO     | strategy | Strategy signal: HOLD → ⏸️  HOLD: Trend=bearish | RSI=48.1 not in buy/sell zone | EMA50=70036.76 | EMA200=70473.46
+2026-03-24 16:24:27 | INFO     | data_fetcher | OHLCV fetched successfully: 300 candles | latest close=69952.8300
+2026-03-24 16:24:27 | INFO     | strategy | Indicators | close=69952.8300 | EMA50=70035.2586 | EMA200=70473.0769 | RSI=47.66
+2026-03-24 16:24:27 | INFO     | strategy | Strategy signal: HOLD → ⏸️  HOLD: Trend=bearish | RSI=47.7 not in buy/sell zone | EMA50=70035.26 | EMA200=70473.08
+2026-03-24 16:25:28 | INFO     | data_fetcher | OHLCV fetched successfully: 300 candles | latest close=69928.0300
+2026-03-24 16:25:28 | INFO     | strategy | Indicators | close=69928.0300 | EMA50=70034.2860 | EMA200=70472.8301 | RSI=47.37
+2026-03-24 16:25:28 | INFO     | strategy | Strategy signal: HOLD → ⏸️  HOLD: Trend=bearish | RSI=47.4 not in buy/sell zone | EMA50=70034.29 | EMA200=70472.83
+2026-03-24 16:26:28 | INFO     | data_fetcher | OHLCV fetched successfully: 300 candles | latest close=70038.7300
+2026-03-24 16:26:28 | INFO     | strategy | Indicators | close=70038.7300 | EMA50=70038.6272 | EMA200=70473.9316 | RSI=48.71
+2026-03-24 16:26:28 | INFO     | strategy | Strategy signal: HOLD → ⏸️  HOLD: Trend=bearish | RSI=48.7 not in buy/sell zone | EMA50=70038.63 | EMA200=70473.93
+2026-03-24 16:27:28 | INFO     | data_fetcher | OHLCV fetched successfully: 300 candles | latest close=70064.0000
+2026-03-24 16:27:28 | INFO     | strategy | Indicators | close=70064.0000 | EMA50=70039.6182 | EMA200=70474.1831 | RSI=49.02
+2026-03-24 16:27:28 | INFO     | strategy | Strategy signal: HOLD → ⏸️  HOLD: Trend=bearish | RSI=49.0 not in buy/sell zone | EMA50=70039.62 | EMA200=70474.18
+2026-03-24 16:28:29 | INFO     | data_fetcher | OHLCV fetched successfully: 300 candles | latest close=70030.0200
+2026-03-24 16:28:29 | INFO     | strategy | Indicators | close=70030.0200 | EMA50=70038.2856 | EMA200=70473.8450 | RSI=48.60
+2026-03-24 16:28:29 | INFO     | strategy | Strategy signal: HOLD → ⏸️  HOLD: Trend=bearish | RSI=48.6 not in buy/sell zone | EMA50=70038.29 | EMA200=70473.84
+2026-03-24 16:29:29 | INFO     | data_fetcher | OHLCV fetched successfully: 300 candles | latest close=70030.0000
+2026-03-24 16:29:29 | INFO     | strategy | Indicators | close=70030.0000 | EMA50=70038.2849 | EMA200=70473.8448 | RSI=48.60
+2026-03-24 16:29:29 | INFO     | strategy | Strategy signal: HOLD → ⏸️  HOLD: Trend=bearish | RSI=48.6 not in buy/sell zone | EMA50=70038.28 | EMA200=70473.84
+2026-03-24 16:29:44 | INFO     | bot.main | Shutdown signal received (2). Stopping after current cycle...
+2026-03-24 16:29:44 | INFO     | bot.main | Trading loop stopped.
+2026-03-24 16:33:38 | INFO     | data_fetcher | Exchange configured in PRODUCTION mode.
+2026-03-24 16:33:38 | INFO     | data_fetcher | Clock synced with Binance server. Offset: 1740ms
+2026-03-24 16:33:38 | INFO     | bot.main | Bot started. Mode=DRY-RUN | Symbol=BTC/USDT | TF=1h
+2026-03-24 16:33:41 | INFO     | bot.main | Starting trading loop | symbol=BTC/USDT | tf=1h | interval=60s
+2026-03-24 16:33:46 | INFO     | data_fetcher | OHLCV fetched successfully: 300 candles | latest close=70100.0000
+2026-03-24 16:33:46 | INFO     | strategy | Indicators | close=70100.0000 | EMA50=70041.0300 | EMA200=70474.5413 | RSI=49.48
+2026-03-24 16:33:46 | INFO     | strategy | Strategy signal: HOLD → ⏸️  HOLD: Trend=bearish | RSI=49.5 not in buy/sell zone | EMA50=70041.03 | EMA200=70474.54
+2026-03-24 16:34:48 | INFO     | data_fetcher | OHLCV fetched successfully: 300 candles | latest close=70083.2600
+2026-03-24 16:34:48 | INFO     | strategy | Indicators | close=70083.2600 | EMA50=70040.3735 | EMA200=70474.3747 | RSI=49.27
+2026-03-24 16:34:48 | INFO     | strategy | Strategy signal: HOLD → ⏸️  HOLD: Trend=bearish | RSI=49.3 not in buy/sell zone | EMA50=70040.37 | EMA200=70474.37
+2026-03-24 16:35:50 | INFO     | data_fetcher | OHLCV fetched successfully: 300 candles | latest close=70091.6900
+2026-03-24 16:35:50 | INFO     | strategy | Indicators | close=70091.6900 | EMA50=70040.7041 | EMA200=70474.4586 | RSI=49.37
+2026-03-24 16:35:50 | INFO     | strategy | Strategy signal: HOLD → ⏸️  HOLD: Trend=bearish | RSI=49.4 not in buy/sell zone | EMA50=70040.70 | EMA200=70474.46
+2026-03-24 16:36:51 | INFO     | data_fetcher | OHLCV fetched successfully: 300 candles | latest close=70099.9900
+2026-03-24 16:36:51 | INFO     | strategy | Indicators | close=70099.9900 | EMA50=70041.0296 | EMA200=70474.5412 | RSI=49.48
+2026-03-24 16:36:51 | INFO     | strategy | Strategy signal: HOLD → ⏸️  HOLD: Trend=bearish | RSI=49.5 not in buy/sell zone | EMA50=70041.03 | EMA200=70474.54
+2026-03-24 16:37:53 | INFO     | data_fetcher | OHLCV fetched successfully: 300 candles | latest close=70074.2200
+2026-03-24 16:37:53 | INFO     | strategy | Indicators | close=70074.2200 | EMA50=70040.0190 | EMA200=70474.2848 | RSI=49.15
+2026-03-24 16:37:53 | INFO     | strategy | Strategy signal: HOLD → ⏸️  HOLD: Trend=bearish | RSI=49.2 not in buy/sell zone | EMA50=70040.02 | EMA200=70474.28
+2026-03-24 16:38:55 | INFO     | data_fetcher | OHLCV fetched successfully: 300 candles | latest close=70199.9900
+2026-03-24 16:38:55 | INFO     | strategy | Indicators | close=70199.9900 | EMA50=70044.9511 | EMA200=70475.5362 | RSI=50.75
+2026-03-24 16:38:55 | INFO     | strategy | Strategy signal: SELL → 📉 SELL: EMA50(70044.95) < EMA200(70475.54) [bearish] | RSI=50.7 in sell zone [50.0-70.0]
+2026-03-24 16:38:55 | WARNING  | notifier | Telegram send failed: {"ok":false,"error_code":400,"description":"Bad Request: can't parse entities: Unsupported start tag \"\" at byte offset 27"}
+2026-03-24 16:39:56 | INFO     | data_fetcher | OHLCV fetched successfully: 300 candles | latest close=70172.0000
+2026-03-24 16:39:56 | INFO     | strategy | Indicators | close=70172.0000 | EMA50=70043.8535 | EMA200=70475.2577 | RSI=50.40
+2026-03-24 16:39:56 | INFO     | strategy | Strategy signal: SELL → 📉 SELL: EMA50(70043.85) < EMA200(70475.26) [bearish] | RSI=50.4 in sell zone [50.0-70.0]
+2026-03-24 16:39:57 | WARNING  | notifier | Telegram send failed: {"ok":false,"error_code":400,"description":"Bad Request: can't parse entities: Unsupported start tag \"\" at byte offset 27"}
+2026-03-24 16:40:04 | INFO     | bot.main | Shutdown signal received (2). Stopping after current cycle...
+2026-03-24 16:40:07 | INFO     | bot.main | Trading loop stopped.
